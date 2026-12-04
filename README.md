@@ -25,12 +25,12 @@
 ```typescript
 const gamalAhmed: SoftwareEngineer = {
   name: "Gamal Ahmed",
-  role: "Lead Full-Stack Engineer & System Architect",
+  role: "Junior Software Engineer",
   location: "Cairo, Egypt",
   education: "B.Sc. in Computer Science & Informatics (2025)",
-  focus: ["Enterprise ERP Systems", "ACID Transactions", "Concurrency Control", "3D WebGL & AI"],
+  focus: ["Full-stack web apps (Masar ERP)", "Database transactions", "Linux, networking and monitoring labs", "Python tools"],
   stack: ["Next.js 15", "React 19", "TypeScript", "Prisma ORM", "PostgreSQL", "Node.js", "Tailwind CSS"],
-  status: "Open to High-Impact Full-Time Engineering Roles & Enterprise Contracts"
+  status: "Open to junior software engineer and IT roles"
 };
 ```
 
@@ -52,9 +52,9 @@ const gamalAhmed: SoftwareEngineer = {
 
 ---
 
-## 🏛️ System Architecture & Engineering Blueprint
+## How Masar ERP Is Structured
 
-As a full-stack engineer, I design applications around **data consistency, transactional integrity (ACID), zero race conditions**, and smooth, responsive UI/UX across RTL and LTR locales:
+As a junior engineer, I care about **data consistency and database transactions**, and about a clear UI in both RTL and LTR languages. This is the structure of my Masar ERP project:
 
 ```mermaid
 flowchart TD
@@ -63,13 +63,13 @@ flowchart TD
     UI["Next.js 15 App Router & React 19"]
     STYLING["Tailwind CSS v4 + shadcn/ui"]
     I18N["next-intl (Bilingual ar-EG / en-US)"]
-    VIZ["Interactive Recharts & 3D WebGL"]
+    VIZ["Recharts dashboards"]
   end
 
   subgraph Gateway ["Edge & Security Middleware"]
     direction TB
     EDGE["Edge Routing & CSP Nonce Guard"]
-    AUTH["Auth.js v5 (Edge Session Validation)"]
+    AUTH["Auth.js v5 sessions"]
     RATELIMIT["Postgres-Backed Persistent Rate Limiting"]
     RBAC["Granular Role-Based Access Control (RBAC)"]
   end
@@ -264,6 +264,6 @@ flowchart TD
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E,0D9488,14B8A6,06B6D4&height=120&section=footer" width="100%" alt="Footer Wave" />
 
 <div align="center">
-  <b>Let's build something exceptional together!</b><br/>
-  💼 Available for Full-Time & Contract Roles • ✉️ <a href="mailto:gamal.ahmed.dev@gmail.com">gamal.ahmed.dev@gmail.com</a> • 🌐 <a href="https://gamal-iota.vercel.app">gamalahmed.dev</a>
+  <b>Open to junior software engineer and IT roles.</b><br/>
+  💼 Looking for a full-time role • ✉️ <a href="mailto:gamal.ahmed.dev@gmail.com">gamal.ahmed.dev@gmail.com</a> • 🌐 <a href="https://gamal-iota.vercel.app">gamalahmed.dev</a>
 </div>
