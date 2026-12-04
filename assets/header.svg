@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Gamal Ahmed, IT specialist and systems administrator">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2e2b"/><stop offset="0.6" stop-color="#0f766e"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06"/></pattern>
+</defs>
+<style>
+.mono{font-family:'Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.name{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:54px;fill:#fff}
+.role{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;fill:#99f6e4;letter-spacing:1px}
+.sub{font-size:20px;fill:#e6fffb}
+.prompt{fill:#5eead4}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{r:5}50%{r:8}}
+.node{fill:#5eead4;animation:pulse 3s ease-in-out infinite}
+@keyframes t0{0%,0.00%{width:0}9.00%,18.40%{width:570px}20.00%,100%{width:0}}
+#c0{animation:t0 20.0s steps(30,end) infinite}
+@keyframes t1{0%,20.00%{width:0}29.00%,38.40%{width:525px}40.00%,100%{width:0}}
+#c1{animation:t1 20.0s steps(30,end) infinite}
+@keyframes t2{0%,40.00%{width:0}49.00%,58.40%{width:513px}60.00%,100%{width:0}}
+#c2{animation:t2 20.0s steps(30,end) infinite}
+@keyframes t3{0%,60.00%{width:0}69.00%,78.40%{width:581px}80.00%,100%{width:0}}
+#c3{animation:t3 20.0s steps(30,end) infinite}
+@keyframes t4{0%,80.00%{width:0}89.00%,98.40%{width:435px}100.00%,100%{width:0}}
+#c4{animation:t4 20.0s steps(30,end) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+<rect width="1000" height="260" rx="14" fill="url(#grid)"/>
+<!-- network topology, right side -->
+<g stroke="#99f6e4" stroke-opacity="0.45" stroke-width="2" fill="none">
+<path id="l1" d="M800 70 L900 120"/><path id="l2" d="M800 70 L760 160"/><path id="l3" d="M900 120 L880 205"/><path id="l4" d="M760 160 L880 205"/><path id="l5" d="M800 70 L700 100"/>
+</g>
+<circle class="node" cx="800" cy="70" r="6"/><circle class="node" cx="900" cy="120" r="6" style="animation-delay:.6s"/>
+<circle class="node" cx="760" cy="160" r="6" style="animation-delay:1.2s"/><circle class="node" cx="880" cy="205" r="6" style="animation-delay:1.8s"/>
+<circle class="node" cx="700" cy="100" r="6" style="animation-delay:2.4s"/>
+<circle r="3.5" fill="#fff"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="2.5s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
+<text x="40" y="92" class="name">Gamal Ahmed</text>
+<text x="42" y="132" class="role">IT SPECIALIST  |  SYSTEMS ADMINISTRATOR  |  FULL-STACK DEVELOPER</text>
+<text x="42" y="196" class="mono sub prompt">$</text>
+<clipPath id="cp0"><rect id="c0" x="70" y="170" height="34" width="0"/></clipPath><text x="72" y="196" class="mono sub" clip-path="url(#cp0)">Linux servers: SSH hardening, ufw, fail2ban, Nginx</text>
+<clipPath id="cp1"><rect id="c1" x="70" y="170" height="34" width="0"/></clipPath><text x="72" y="196" class="mono sub" clip-path="url(#cp1)">Monitoring: Zabbix 7.0 lab with Docker Compose</text>
+<clipPath id="cp2"><rect id="c2" x="70" y="170" height="34" width="0"/></clipPath><text x="72" y="196" class="mono sub" clip-path="url(#cp2)">Networking: VLANs and inter-VLAN routing labs</text>
+<clipPath id="cp3"><rect id="c3" x="70" y="170" height="34" width="0"/></clipPath><text x="72" y="196" class="mono sub" clip-path="url(#cp3)">Windows Server: Active Directory, DNS, Group Policy</text>
+<clipPath id="cp4"><rect id="c4" x="70" y="170" height="34" width="0"/></clipPath><text x="72" y="196" class="mono sub" clip-path="url(#cp4)">Python apps: Streamlit, OpenCV, SQLite</text>
+<text x="42" y="236" class="mono" font-size="13" fill="#99f6e4" fill-opacity="0.8">Cairo, Egypt  -  every lab below says what was tested and what was not</text>
+</svg>
