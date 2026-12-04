@@ -97,113 +97,136 @@ flowchart TD
 
 ---
 
-## 🚀 Flagship Projects
+## Flagship Projects
 
 <table>
   <thead>
     <tr>
-      <th width="30%">Project</th>
-      <th width="45%">Architecture & Technical Highlights</th>
-      <th width="25%">Links & Live Demos</th>
+      <th width="28%">Project</th>
+      <th width="50%">What it is and what was checked</th>
+      <th width="22%">Links</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>
-        <b>🏢 Masar ERP (مسار)</b><br/>
-        <sub>Enterprise Resource Planning & Financial System</sub>
+        <b>Masar ERP (مسار)</b><br/>
+        <sub>Full-stack ERP: accounting, inventory, sales, HR</sub>
       </td>
       <td>
-        • <b>Next.js 15 App Router + React 19 + TypeScript + Prisma ORM + PostgreSQL</b><br/>
-        • Full double-entry financial accounting with automated general ledger posting.<br/>
-        • Multi-warehouse inventory with <code>SELECT FOR UPDATE</code> row-level concurrency locks.<br/>
-        • Edge-compatible Auth.js v5, DB-backed rate limiting, and bilingual RTL/LTR dashboards.
+        • <b>Next.js 15, React 19, TypeScript, Prisma, PostgreSQL, Auth.js v5</b><br/>
+        • Double-entry accounting with journal posting, purchasing, sales, payroll and reports (48 Prisma models).<br/>
+        • Stock updates use <code>SELECT ... FOR UPDATE</code> row locks to avoid race conditions.<br/>
+        • Arabic and English UI, database-backed rate limiting, 21 unit test files and 13 Playwright e2e specs in the repo.
       </td>
       <td>
-        <a href="https://erp-system-one-alpha.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/erp-system"><b>💻 Source Code</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🌍 Sky – 3D Weather Globe</b><br/>
-        <sub>Interactive Atmospheric Telemetry Platform</sub>
-      </td>
-      <td>
-        • <b>React + Three.js + WebGL + Tailwind CSS + OpenWeather API</b><br/>
-        • Real-time 3D interactive globe with day/night terminator lighting at 60 FPS.<br/>
-        • Geographic latitude/longitude to 3D sphere coordinate vector projection.<br/>
-        • Granular 7-day predictive forecasts, UV tracking, wind velocity & humidity metrics.
-      </td>
-      <td>
-        <a href="https://sky-five-sage.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/sky"><b>💻 Source Code</b></a>
+        <a href="https://erp-system-one-alpha.vercel.app"><b>Live demo</b></a><br/>
+        <a href="https://github.com/ga5e8je99/erp-system"><b>Source</b></a>
       </td>
     </tr>
     <tr>
       <td>
-        <b>🤖 JobMatch AI</b><br/>
-        <sub>Smart ATS Resume Analyzer & Builder</sub>
+        <b>Network VLAN Lab</b><br/>
+        <sub>VLANs and inter-VLAN routing (IT / networking)</sub>
       </td>
       <td>
-        • <b>Next.js 15 + TypeScript + Tailwind CSS + Framer Motion</b><br/>
-        • Real-time ATS parser evaluating keyword density, formatting, and structural compliance.<br/>
-        • Missing keyword extraction matrix mapped against target job descriptions.<br/>
-        • Clean single-column ISO A4 machine-readable PDF resume export.
+        • <b>Linux network namespaces, iproute2; Cisco IOS configs</b><br/>
+        • 14 checks run and passing: gateway reachability, inter-VLAN routing, trunk and access ports, layer 2 isolation, guest policy.<br/>
+        • Limits stated in the README: the Cisco configs were not run on real devices or Packet Tracer.
       </td>
       <td>
-        <a href="https://ai-resume-lilac-seven.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/AI-Resume"><b>💻 Source Code</b></a>
+        <a href="https://github.com/ga5e8je99/network-vlan-lab"><b>Source and test notes</b></a>
       </td>
     </tr>
     <tr>
       <td>
-        <b>🍕 PizzaHouse Delivery</b><br/>
-        <sub>E-Commerce Food Ordering Platform</sub>
+        <b>Zabbix Monitoring Lab</b><br/>
+        <sub>Monitoring stack with templates and dashboards</sub>
       </td>
       <td>
-        • <b>React + Redux Toolkit + Node.js + Express + MongoDB</b><br/>
-        • Interactive stone-baked pizza customizer with dynamic multi-topping calculations.<br/>
-        • Persistent Redux Toolkit cart state with promo-code validation and delivery math.<br/>
-        • Responsive mobile-first interface with sub-second cart updates.
+        • <b>Zabbix 7.0, Docker Compose, Linux and Windows templates</b><br/>
+        • Templates import into Zabbix through the API; trigger examples and docs included.<br/>
+        • Not tested yet: the full compose stack, ICMP items, systemd discovery and the Windows template on a real agent.
       </td>
       <td>
-        <a href="https://pizza-delivery-app.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/pizza-lab"><b>💻 Source Code</b></a>
+        <a href="https://github.com/ga5e8je99/zabbix-monitoring-lab"><b>Source and test notes</b></a>
       </td>
     </tr>
     <tr>
       <td>
-        <b>📚 BookStore</b><br/>
-        <sub>Curated Digital Reading & Book E-Commerce</sub>
+        <b>Linux Server Admin Baseline</b><br/>
+        <sub>Ubuntu server hardening scripts</sub>
       </td>
       <td>
-        • <b>Next.js + Node.js + Express + MongoDB (MVC Architecture)</b><br/>
-        • High-speed multi-criteria catalog search across 15,000+ curated literature titles.<br/>
-        • Secure JWT authentication, quick preview modal spotlight, and encrypted checkout.
+        • <b>Bash, SSH hardening, ufw, fail2ban, unattended upgrades, Nginx, backup rotation, health check</b><br/>
+        • Scripts run in dry-run mode and have a test runner.<br/>
+        • Not tested yet: a real <code>--apply</code> run on an Ubuntu VM, ufw and fail2ban banning.
       </td>
       <td>
-        <a href="https://dashboard-mu-ochre-23.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/book-store"><b>💻 Source Code</b></a>
+        <a href="https://github.com/ga5e8je99/linux-server-admin"><b>Source and test notes</b></a>
       </td>
     </tr>
     <tr>
       <td>
-        <b>💬 NeoChat</b><br/>
-        <sub>Multimodal AI Assistant & Visual Studio</sub>
+        <b>Windows Server Home Lab</b><br/>
+        <sub>Active Directory lab in VirtualBox</sub>
       </td>
       <td>
-        • <b>React 19 + Material-UI (MUI v7) + Google Gemini 2.5 + FLUX AI</b><br/>
-        • Multimodal visual image reasoning via drag-and-drop & clipboard paste.<br/>
-        • High-resolution AI artwork synthesis with FLUX and live Web Speech voice dictation.
+        • <b>Windows Server 2019, Windows 10, AD DS, DNS, Group Policy</b><br/>
+        • Domain controller (lab.local), organizational units, users and groups, client domain join, shared folders and Group Policy, with troubleshooting notes.
       </td>
       <td>
-        <a href="https://neo-pi-six.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/neo"><b>💻 Source Code</b></a>
+        <a href="https://github.com/ga5e8je99/home-lab"><b>Documentation</b></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>Face Recognition Attendance</b><br/>
+        <sub>Python web app with a public demo mode</sub>
+      </td>
+      <td>
+        • <b>Python, Streamlit, OpenCV (YuNet + SFace), SQLite, Plotly</b><br/>
+        • Dashboard, attendance log, CSV/Excel export, admin login with PBKDF2 password hashing.<br/>
+        • Tested locally: pipeline and demo mode. Accuracy on other people and lighting was not tested. The demo has sample faces only.
+      </td>
+      <td>
+        <a href="https://attendance-hmxddk6e2mrhvwjrysolyy.streamlit.app/"><b>Live demo</b></a><br/>
+        <a href="https://github.com/ga5e8je99/attendance"><b>Source and tests</b></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>JobMatch AI</b><br/>
+        <sub>Resume builder and ATS score checker</sub>
+      </td>
+      <td>
+        • <b>Next.js 16, React 19, TypeScript, Tailwind CSS, MongoDB</b><br/>
+        • Deterministic ATS scoring, in-browser PDF text extraction, A4 resume preview, cover letter generator.<br/>
+        • Unit tests for the ATS analyzer and cover letter code are in the repo.
+      </td>
+      <td>
+        <a href="https://ai-resume-nine-tau.vercel.app/"><b>Live demo</b></a><br/>
+        <a href="https://github.com/ga5e8je99/AI-Resume"><b>Source</b></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>Sky: 3D Weather Globe</b><br/>
+        <sub>Interactive globe with live weather data</sub>
+      </td>
+      <td>
+        • <b>React 19, Three.js (react-three-fiber), Vite, weather API</b><br/>
+        • Interactive 3D globe that shows weather data per location (humidity among the fields).
+      </td>
+      <td>
+        <a href="https://sky-five-sage.vercel.app"><b>Live demo</b></a><br/>
+        <a href="https://github.com/ga5e8je99/sky"><b>Source</b></a>
       </td>
     </tr>
   </tbody>
 </table>
+
+<sub>The lab repositories and the attendance app list what was tested and what was not in their READMEs. More work: <a href="https://github.com/ga5e8je99/pizza-lab">Pizza Lab</a>, <a href="https://github.com/ga5e8je99/book-store">BookStore</a>, <a href="https://github.com/ga5e8je99/dawati-wedding-invitations">Dawati wedding invitations</a> (static demo, fake data).</sub>
 
 ---
 
