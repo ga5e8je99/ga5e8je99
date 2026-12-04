@@ -1,14 +1,6 @@
 <div align="center">
 
-<!-- Animated Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E,0D9488,14B8A6,06B6D4,3B82F6&height=220&section=header&text=Gamal%20Ahmed&fontSize=48&fontAlignY=36&fontColor=ffffff&desc=Lead%20Full-Stack%20Software%20Engineer%20%7C%20System%20Architect&descAlignY=58&descAlign=50&descSize=18&animation=twinkling" width="100%" alt="Gamal Ahmed Header" />
-
-<!-- Animated Typing SVG -->
-<p align="center">
-  <a href="https://github.com/ga5e8je99">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=14B8A6&center=true&vCenter=true&multiline=false&width=650&height=48&lines=%F0%9F%9A%80+Lead+Full-Stack+Architect+%26+Engineer;%E2%9A%A1+Next.js+15%2C+React+19+%26+TypeScript+Specialist;%F0%9F%8F%A2+Architecting+ACID-Safe+Enterprise+ERP+Platforms;%F0%9F%9B%A1%EF%B8%8F+Concurrency-Safe+PostgreSQL+%26+Prisma+Transactions;%F0%9F%8C%8D+Building+High-Performance+3D+%26+AI+Web+Applications" alt="Typing SVG Animation" />
-  </a>
-</p>
+<img src="assets/header.svg" width="100%" alt="Gamal Ahmed, IT specialist, systems administrator and full-stack developer" />
 
 <!-- Social & Portfolio Badges -->
 <p align="center">
@@ -19,6 +11,20 @@
 </p>
 
 <br/>
+
+<p align="center">
+  <a href="https://attendance-hmxddk6e2mrhvwjrysolyy.streamlit.app/"><img src="https://img.shields.io/badge/Try%20it-Attendance%20live%20demo-0F766E?style=for-the-badge&logo=streamlit&logoColor=white" alt="Try the attendance live demo" /></a>
+  <a href="https://github.com/ga5e8je99/attendance"><img src="https://img.shields.io/badge/Read-Attendance%20source%20and%20tests-181717?style=for-the-badge&logo=github&logoColor=white" alt="Attendance source" /></a>
+</p>
+<p align="center"><sub>The demo uses sample faces only. Photos are processed in memory and nothing is stored. It may take a few seconds to wake up.</sub></p>
+
+<p align="center">
+  <img src="assets/terminal.svg" width="860" alt="Terminal summary of lab projects: what was tested and what was not" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-snake.svg" alt="Contribution graph snake animation" />
+</p>
 
 ```typescript
 const gamalAhmed: SoftwareEngineer = {
@@ -192,53 +198,4 @@ flowchart TD
       </td>
       <td>
         • <b>React 19 + Material-UI (MUI v7) + Google Gemini 2.5 + FLUX AI</b><br/>
-        • Multimodal visual image reasoning via drag-and-drop & clipboard paste.<br/>
-        • High-resolution AI artwork synthesis with FLUX and live Web Speech voice dictation.
-      </td>
-      <td>
-        <a href="https://neo-pi-six.vercel.app"><b>🌐 Live Application</b></a><br/>
-        <a href="https://github.com/ga5e8je99/neo"><b>💻 Source Code</b></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## 🐍 Contribution Graph & Activity
-
-<div align="center">
-
-<!-- Animated Contribution Snake -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
-
-<br/>
-
-<!-- Animated Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ga5e8je99&theme=tokyo-night&bg_color=070b14&color=14b8a6&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Wave" />
-
-<br/>
-
-<!-- GitHub Analytics Cards with Fire Animation -->
-<img src="https://github-readme-stats.vercel.app/api?username=ga5e8je99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070b14&title_color=14b8a6&icon_color=06b6d4&text_color=94a3b8" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ga5e8je99&layout=compact&theme=tokyonight&hide_border=true&bg_color=070b14&title_color=14b8a6&text_color=94a3b8" height="165" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ga5e8je99&theme=tokyonight&hide_border=true&background=070b14&ring=14b8a6&fire=06b6d4&currStreakLabel=14b8a6" alt="Streak Stats with Fire Animation" />
-
-</div>
-
----
-
-<!-- Animated Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E,0D9488,14B8A6,06B6D4&height=120&section=footer" width="100%" alt="Footer Wave" />
-
-<div align="center">
-  <b>Let's build something exceptional together!</b><br/>
-  💼 Available for Full-Time & Contract Roles • ✉️ <a href="mailto:gamal.ahmed.dev@gmail.com">gamal.ahmed.dev@gmail.com</a> • 🌐 <a href="https://gamal-iota.vercel.app">gamalahmed.dev</a>
-</div>
+        • Multimodal visual image reasoning via drag-and-drop 
