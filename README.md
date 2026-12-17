@@ -1,4 +1,4 @@
-![Gamal Ahmed, Full-Stack Software Engineer](assets/header.png)
+![Gamal Ahmed, Full-Stack Software Engineer](assets/header.gif)
 
 Full-stack software engineer in Cairo, Egypt. B.Sc. in Computer Science and Informatics (2025). I build web applications with Next.js, React, TypeScript, Prisma and PostgreSQL, and I keep Linux, networking and monitoring labs alongside them. Open to junior software engineer and IT roles.
 
