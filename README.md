@@ -1,269 +1,63 @@
-<div align="center">
+![Gamal Ahmed, Full-Stack Software Engineer](assets/header.png)
 
-<img src="assets/header.svg" width="100%" alt="Gamal Ahmed, IT specialist, systems administrator and full-stack developer" />
+Full-stack software engineer in Cairo, Egypt. B.Sc. in Computer Science and Informatics (2025). I build web applications with Next.js, React, TypeScript, Prisma and PostgreSQL, and I keep Linux, networking and monitoring labs alongside them. Open to junior software engineer and IT roles.
 
-<!-- Social & Portfolio Badges -->
-<p align="center">
-  <a href="https://gamal-iota.vercel.app"><img src="https://img.shields.io/badge/Portfolio-gamalahmed.dev-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/gamal-ahmed--"><img src="https://img.shields.io/badge/LinkedIn-gamal--ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gamal.ahmed.dev@gmail.com"><img src="https://img.shields.io/badge/Email-gamal.ahmed.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ga5e8je99"><img src="https://img.shields.io/badge/GitHub-ga5e8je99-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+- Portfolio: https://gamal-iota.vercel.app
+- LinkedIn: https://linkedin.com/in/gamal-ahmed--
+- Email: gamal.ahmed.dev@gmail.com
+- GitHub: https://github.com/ga5e8je99
 
-<br/>
+## Projects
 
-<p align="center">
-  <a href="https://attendance-hmxddk6e2mrhvwjrysolyy.streamlit.app/"><img src="https://img.shields.io/badge/Try%20it-Attendance%20live%20demo-0F766E?style=for-the-badge&logo=streamlit&logoColor=white" alt="Try the attendance live demo" /></a>
-  <a href="https://github.com/ga5e8je99/attendance"><img src="https://img.shields.io/badge/Read-Attendance%20source%20and%20tests-181717?style=for-the-badge&logo=github&logoColor=white" alt="Attendance source" /></a>
-</p>
-<p align="center"><sub>The demo uses sample faces only. Photos are processed in memory and nothing is stored. It may take a few seconds to wake up.</sub></p>
+**Masar ERP** — Full-stack ERP: double-entry accounting, inventory, sales, purchasing, HR and reports. Next.js 15, React 19, TypeScript, Prisma, PostgreSQL, Auth.js v5, Arabic and English UI, row-level locks on stock updates. 21 unit test files and 13 Playwright e2e specs in the repo.
+[Live demo](https://erp-system-one-alpha.vercel.app) · [Source](https://github.com/ga5e8je99/erp-system)
 
-<p align="center">
-  <img src="assets/terminal.svg" width="860" alt="Terminal summary of lab projects: what was tested and what was not" />
-</p>
+**Shifa Clinic** — Clinic management: patients, appointments, medical records, prescriptions, lab orders, invoices and a patient portal, in Arabic and English, with role-based access for seven roles. Next.js 15, Prisma, PostgreSQL, Auth.js.
+[Live demo](https://shifa-clinic-alpha.vercel.app) · [Source](https://github.com/ga5e8je99/shifa-clinic)
 
-```typescript
-const gamalAhmed: SoftwareEngineer = {
-  name: "Gamal Ahmed",
-  role: "Junior Software Engineer",
-  location: "Cairo, Egypt",
-  education: "B.Sc. in Computer Science & Informatics (2025)",
-  focus: ["Full-stack web apps (Masar ERP)", "Database transactions", "Linux, networking and monitoring labs", "Python tools"],
-  stack: ["Next.js 15", "React 19", "TypeScript", "Prisma ORM", "PostgreSQL", "Node.js", "Tailwind CSS"],
-  status: "Open to junior software engineer and IT roles"
-};
-```
+**JobMatch AI** — Resume builder and ATS score checker: deterministic scoring, in-browser PDF text extraction, A4 resume preview, cover letter generator. Next.js 16, React 19, TypeScript, MongoDB. Unit tests for the ATS analyzer and cover letter code are in the repo.
+[Live demo](https://ai-resume-nine-tau.vercel.app) · [Source](https://github.com/ga5e8je99/AI-Resume)
 
-</div>
+**NileNites** — Hotel, car rental and tour booking platform with an admin area and manual payment options. Next.js, TypeScript, Prisma.
+[Source](https://github.com/ga5e8je99/NileNites)
 
----
+**Face Recognition Attendance** — Python web app: Streamlit, OpenCV (YuNet + SFace), SQLite, Plotly. Dashboard, attendance log, CSV and Excel export, admin login with PBKDF2 password hashing. The demo uses sample faces only; accuracy on other people and lighting was not tested.
+[Live demo](https://attendance-hmxddk6e2mrhvwjrysolyy.streamlit.app) · [Source](https://github.com/ga5e8je99/attendance)
 
-## 🛠️ Animated Tech Stack & Tools
+**Sky** — 3D weather globe showing live weather data per location. React 19, Three.js, Vite.
+[Live demo](https://sky-five-sage.vercel.app) · [Source](https://github.com/ga5e8je99/sky)
 
-<div align="center">
+**BookStore** — Storefront and admin dashboard for a book shop. Next.js 16, React 19.
+[Source](https://github.com/ga5e8je99/book-store)
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,prisma,nodejs,express,mongodb,docker,git,vite,redux,threejs&theme=dark" alt="Animated Tech Stack Icons" />
-  </a>
-</p>
+**Pizza Lab** — Pizza ordering and delivery application.
+[Source](https://github.com/ga5e8je99/pizza-lab)
 
-</div>
+**Dawati** — Animated Arabic wedding invitations, static demo with fake sample data.
+[Source](https://github.com/ga5e8je99/dawati-wedding-invitations)
 
----
+## IT and systems labs
 
-## How Masar ERP Is Structured
+**Network VLAN Lab** — VLANs and inter-VLAN routing with Linux network namespaces and iproute2, plus Cisco IOS configs. 14 checks run and passing: gateway reachability, inter-VLAN routing, trunk and access ports, layer 2 isolation, guest policy. The Cisco configs were not run on real devices or Packet Tracer.
+[Source and test notes](https://github.com/ga5e8je99/network-vlan-lab)
 
-As a junior engineer, I care about **data consistency and database transactions**, and about a clear UI in both RTL and LTR languages. This is the structure of my Masar ERP project:
+**Zabbix Monitoring Lab** — Zabbix 7.0 with Docker Compose, Linux and Windows templates that import through the API, with trigger examples and docs. Not tested yet: the full compose stack, ICMP items, systemd discovery and the Windows template on a real agent.
+[Source and test notes](https://github.com/ga5e8je99/zabbix-monitoring-lab)
 
-```mermaid
-flowchart TD
-  subgraph Client ["Client & Presentation Layer (RTL / LTR)"]
-    direction TB
-    UI["Next.js 15 App Router & React 19"]
-    STYLING["Tailwind CSS v4 + shadcn/ui"]
-    I18N["next-intl (Bilingual ar-EG / en-US)"]
-    VIZ["Recharts dashboards"]
-  end
+**Linux Server Admin Baseline** — Ubuntu server hardening scripts: SSH, ufw, fail2ban, unattended upgrades, Nginx, backup rotation and a health check. Scripts run in dry-run mode with a test runner; a real `--apply` run on an Ubuntu VM was not tested.
+[Source and test notes](https://github.com/ga5e8je99/linux-server-admin)
 
-  subgraph Gateway ["Edge & Security Middleware"]
-    direction TB
-    EDGE["Edge Routing & CSP Nonce Guard"]
-    AUTH["Auth.js v5 sessions"]
-    RATELIMIT["Postgres-Backed Persistent Rate Limiting"]
-    RBAC["Granular Role-Based Access Control (RBAC)"]
-  end
+**Windows Server Home Lab** — Active Directory lab in VirtualBox: Windows Server 2019 and Windows 10, AD DS, DNS, Group Policy, client domain join, shared folders and troubleshooting notes.
+[Documentation](https://github.com/ga5e8je99/home-lab)
 
-  subgraph Domain ["Domain & Transaction Engine"]
-    direction TB
-    TX["ACID $transaction Coordination"]
-    LOCK["Row-Level Locks (SELECT FOR UPDATE)"]
-    ACCOUNTING["Automated Double-Entry General Ledger"]
-    MONEY["Fixed Precision Money Engine (Decimal 15,2)"]
-  end
+**IT Help Desk Dashboard** — Interactive Excel dashboard tracking 50 sample support tickets with KPI cards, SLA tracking and trend charts.
+[Source](https://github.com/ga5e8je99/it-help-desk-dashboard)
 
-  subgraph Data ["Data & Storage Layer"]
-    direction TB
-    PRISMA["Prisma ORM (Schema & Migrations)"]
-    POSTGRES[("PostgreSQL 16 Engine")]
-    MONGO[("MongoDB Collections")]
-    BLOB["Vercel Blob Storage"]
-  end
+**IT Automation Scripts** — PowerShell scripts for common help desk and system administration tasks, with what has and has not been run stated in the README.
+[Source](https://github.com/ga5e8je99/IT-Automation-Scripts)
 
-  Client --> Gateway
-  Gateway --> Domain
-  Domain --> Data
-```
+## Elsewhere
 
----
+Xoltrim Studio site: https://github.com/ga5e8je99/xoltrim-studio · Links page: https://gamal-links.vercel.app
 
-## Flagship Projects
-
-<table>
-  <thead>
-    <tr>
-      <th width="28%">Project</th>
-      <th width="50%">What it is and what was checked</th>
-      <th width="22%">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <b>Masar ERP (مسار)</b><br/>
-        <sub>Full-stack ERP: accounting, inventory, sales, HR</sub>
-      </td>
-      <td>
-        • <b>Next.js 15, React 19, TypeScript, Prisma, PostgreSQL, Auth.js v5</b><br/>
-        • Double-entry accounting with journal posting, purchasing, sales, payroll and reports (48 Prisma models).<br/>
-        • Stock updates use <code>SELECT ... FOR UPDATE</code> row locks to avoid race conditions.<br/>
-        • Arabic and English UI, database-backed rate limiting, 21 unit test files and 13 Playwright e2e specs in the repo.
-      </td>
-      <td>
-        <a href="https://erp-system-one-alpha.vercel.app"><b>Live demo</b></a><br/>
-        <a href="https://github.com/ga5e8je99/erp-system"><b>Source</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Network VLAN Lab</b><br/>
-        <sub>VLANs and inter-VLAN routing (IT / networking)</sub>
-      </td>
-      <td>
-        • <b>Linux network namespaces, iproute2; Cisco IOS configs</b><br/>
-        • 14 checks run and passing: gateway reachability, inter-VLAN routing, trunk and access ports, layer 2 isolation, guest policy.<br/>
-        • Limits stated in the README: the Cisco configs were not run on real devices or Packet Tracer.
-      </td>
-      <td>
-        <a href="https://github.com/ga5e8je99/network-vlan-lab"><b>Source and test notes</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Zabbix Monitoring Lab</b><br/>
-        <sub>Monitoring stack with templates and dashboards</sub>
-      </td>
-      <td>
-        • <b>Zabbix 7.0, Docker Compose, Linux and Windows templates</b><br/>
-        • Templates import into Zabbix through the API; trigger examples and docs included.<br/>
-        • Not tested yet: the full compose stack, ICMP items, systemd discovery and the Windows template on a real agent.
-      </td>
-      <td>
-        <a href="https://github.com/ga5e8je99/zabbix-monitoring-lab"><b>Source and test notes</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Linux Server Admin Baseline</b><br/>
-        <sub>Ubuntu server hardening scripts</sub>
-      </td>
-      <td>
-        • <b>Bash, SSH hardening, ufw, fail2ban, unattended upgrades, Nginx, backup rotation, health check</b><br/>
-        • Scripts run in dry-run mode and have a test runner.<br/>
-        • Not tested yet: a real <code>--apply</code> run on an Ubuntu VM, ufw and fail2ban banning.
-      </td>
-      <td>
-        <a href="https://github.com/ga5e8je99/linux-server-admin"><b>Source and test notes</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Windows Server Home Lab</b><br/>
-        <sub>Active Directory lab in VirtualBox</sub>
-      </td>
-      <td>
-        • <b>Windows Server 2019, Windows 10, AD DS, DNS, Group Policy</b><br/>
-        • Domain controller (lab.local), organizational units, users and groups, client domain join, shared folders and Group Policy, with troubleshooting notes.
-      </td>
-      <td>
-        <a href="https://github.com/ga5e8je99/home-lab"><b>Documentation</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Face Recognition Attendance</b><br/>
-        <sub>Python web app with a public demo mode</sub>
-      </td>
-      <td>
-        • <b>Python, Streamlit, OpenCV (YuNet + SFace), SQLite, Plotly</b><br/>
-        • Dashboard, attendance log, CSV/Excel export, admin login with PBKDF2 password hashing.<br/>
-        • Tested locally: pipeline and demo mode. Accuracy on other people and lighting was not tested. The demo has sample faces only.
-      </td>
-      <td>
-        <a href="https://attendance-hmxddk6e2mrhvwjrysolyy.streamlit.app/"><b>Live demo</b></a><br/>
-        <a href="https://github.com/ga5e8je99/attendance"><b>Source and tests</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>JobMatch AI</b><br/>
-        <sub>Resume builder and ATS score checker</sub>
-      </td>
-      <td>
-        • <b>Next.js 16, React 19, TypeScript, Tailwind CSS, MongoDB</b><br/>
-        • Deterministic ATS scoring, in-browser PDF text extraction, A4 resume preview, cover letter generator.<br/>
-        • Unit tests for the ATS analyzer and cover letter code are in the repo.
-      </td>
-      <td>
-        <a href="https://ai-resume-nine-tau.vercel.app/"><b>Live demo</b></a><br/>
-        <a href="https://github.com/ga5e8je99/AI-Resume"><b>Source</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Sky: 3D Weather Globe</b><br/>
-        <sub>Interactive globe with live weather data</sub>
-      </td>
-      <td>
-        • <b>React 19, Three.js (react-three-fiber), Vite, weather API</b><br/>
-        • Interactive 3D globe that shows weather data per location (humidity among the fields).
-      </td>
-      <td>
-        <a href="https://sky-five-sage.vercel.app"><b>Live demo</b></a><br/>
-        <a href="https://github.com/ga5e8je99/sky"><b>Source</b></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<sub>The lab repositories and the attendance app list what was tested and what was not in their READMEs. More work: <a href="https://github.com/ga5e8je99/pizza-lab">Pizza Lab</a>, <a href="https://github.com/ga5e8je99/book-store">BookStore</a>, <a href="https://github.com/ga5e8je99/dawati-wedding-invitations">Dawati wedding invitations</a> (static demo, fake data).</sub>
-
----
-
-## 🐍 Contribution Graph & Activity
-
-<div align="center">
-
-<!-- Animated Contribution Snake -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ga5e8je99/ga5e8je99/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
-
-<br/>
-
-<!-- Animated Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ga5e8je99&theme=tokyo-night&bg_color=070b14&color=14b8a6&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Wave" />
-
-<br/>
-
-<!-- GitHub Analytics Cards with Fire Animation -->
-<img src="https://github-readme-stats.vercel.app/api?username=ga5e8je99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070b14&title_color=14b8a6&icon_color=06b6d4&text_color=94a3b8" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ga5e8je99&layout=compact&theme=tokyonight&hide_border=true&bg_color=070b14&title_color=14b8a6&text_color=94a3b8" height="165" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ga5e8je99&theme=tokyonight&hide_border=true&background=070b14&ring=14b8a6&fire=06b6d4&currStreakLabel=14b8a6" alt="Streak Stats with Fire Animation" />
-
-</div>
-
----
-
-<!-- Animated Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F766E,0D9488,14B8A6,06B6D4&height=120&section=footer" width="100%" alt="Footer Wave" />
-
-<div align="center">
-  <b>Open to junior software engineer and IT roles.</b><br/>
-  💼 Looking for a full-time role • ✉️ <a href="mailto:gamal.ahmed.dev@gmail.com">gamal.ahmed.dev@gmail.com</a> • 🌐 <a href="https://gamal-iota.vercel.app">gamalahmed.dev</a>
-</div>
+Open to junior software engineer and IT roles. gamal.ahmed.dev@gmail.com
