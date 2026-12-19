@@ -10,7 +10,7 @@ Full-stack software engineer in Cairo, Egypt. B.Sc. in Computer Science and Info
 ## Projects
 
 **Masar ERP** — Full-stack ERP: double-entry accounting, inventory, sales, purchasing, HR and reports. Next.js 15, React 19, TypeScript, Prisma, PostgreSQL, Auth.js v5, Arabic and English UI, row-level locks on stock updates. 21 unit test files and 13 Playwright e2e specs in the repo.
-[Live demo](https://erp-system-one-alpha.vercel.app) · [Source](https://github.com/ga5e8je99/erp-system)
+[Live demo](https://erp-system-one-alpha.vercel.app)
 
 **Shifa Clinic** — Clinic management: patients, appointments, medical records, prescriptions, lab orders, invoices and a patient portal, in Arabic and English, with role-based access for seven roles. Next.js 15, Prisma, PostgreSQL, Auth.js.
 [Live demo](https://shifa-clinic-alpha.vercel.app) · [Source](https://github.com/ga5e8je99/shifa-clinic)
